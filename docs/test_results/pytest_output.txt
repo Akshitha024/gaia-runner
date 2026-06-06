@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/akshitha-portfolio/projects/gaia-runner/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/akshitha-portfolio/projects/gaia-runner
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 8 items
+
+tests/test_runner.py::test_runner_smoke PASSED                           [ 12%]
+tests/test_tasks.py::test_all_tiers_represented PASSED                   [ 25%]
+tests/test_tasks.py::test_each_task_has_needed_tools PASSED              [ 37%]
+tests/test_tools.py::test_calculator_known_squares PASSED                [ 50%]
+tests/test_tools.py::test_search_eiffel PASSED                           [ 62%]
+tests/test_tools.py::test_extract_pulls_digits PASSED                    [ 75%]
+tests/test_tools.py::test_fx_known_legs PASSED                           [ 87%]
+tests/test_tools.py::test_primes_first_10_sum PASSED                     [100%]
+
+============================== 8 passed in 0.45s ===============================

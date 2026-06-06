@@ -1,0 +1,24 @@
+........                                                                 [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                          Stmts   Miss  Cover
+-------------------------------------------------
+src/gaia/__init__.py              1      0   100%
+src/gaia/agent/__init__.py        0      0   100%
+src/gaia/agent/oracle.py         28      1    96%
+src/gaia/cli/__init__.py          0      0   100%
+src/gaia/cli/main.py             17     17     0%
+src/gaia/judges/__init__.py       0      0   100%
+src/gaia/judges/council.py       27      3    89%
+src/gaia/runner.py               27      0   100%
+src/gaia/tasks/__init__.py        0      0   100%
+src/gaia/tasks/synthetic.py      12      0   100%
+src/gaia/tools/__init__.py        0      0   100%
+src/gaia/tools/registry.py       41      9    78%
+src/gaia/types.py                32      0   100%
+src/gaia/viz/__init__.py          0      0   100%
+src/gaia/viz/charts.py           81      5    94%
+-------------------------------------------------
+TOTAL                           266     35    87%
+8 passed in 0.64s

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: gaia-runner
+message: "GAIA-style multi-tool agent harness with 3-tier scoring and judge council."
+authors:
+  - family-names: "Lingampally"
+    given-names: "Akshitha Reddy"
+date-released: "2025-02-18"
+version: "0.3.0"
+license: "MIT"
+url: "https://github.com/Akshitha024/gaia-runner"
